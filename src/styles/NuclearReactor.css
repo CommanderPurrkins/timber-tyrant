@@ -1,0 +1,127 @@
+.nuclear-panel
+{
+    background-image: url('../assets/images/tree-panel-background.png'); 
+
+    background-position: center;
+    background-repeat: repeat;
+    background-size: contain; 
+    background-color: transparent; 
+
+    justify-content: space-between; 
+    align-items: center; 
+    text-align: center;
+
+    display: flex;
+    flex-direction: column; 
+
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 0.5rem rgba(0, 0, 0, 0.5);
+
+    padding: 2.5rem 2.5rem; 
+    
+    margin: 2rem;
+
+    max-width: 50rem;
+}
+
+.nuclear-panel:hover 
+{
+  box-shadow: 0 0.5rem 0.5rem rgba(0, 0, 0, 0.75);
+}
+
+.nuke-bar
+{
+  background-color: #eee;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25) inset;
+  border: 0.2rem solid rgba(0, 0, 0, 0.75);
+
+  width: 12rem;   
+  height: 1rem; 
+  
+  border-radius: 0.5rem;
+  overflow: hidden;
+
+  writing-mode: horizontal-tb;
+  direction: rtl;
+}
+
+.nuke-bar[value]::-webkit-progress-value 
+{
+  background-image:
+	linear-gradient(45deg, transparent 33%, rgba(0, 0, 0, .1) 33%, rgba(0,0, 0, .1) 66%, transparent 66%),
+  linear-gradient(to right, rgba(167, 89, 89, 0.25), rgba(0, 0, 0, .25)),
+  linear-gradient(to top, rgb(0, 255, 0), rgb(150, 255, 0));
+
+  border-radius: 0.5rem;
+
+  background-size: 35px 20px, 100% 100%, 100% 100%;
+}
+
+.nuke-zone
+{
+  justify-content: space-between; 
+  align-items: center; 
+  text-align: center;
+
+  display: flex;
+}
+
+.nuke-text
+{
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+}
+
+.reactor-building
+{
+  background-image: url('../assets/images/reactor.png'); 
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain; 
+  background-color: transparent; 
+
+  width: 25rem; 
+  height: 20rem;
+}
+
+.reactor-control-rods
+{
+  position: absolute;
+  
+  top: var(--control-rod-value, 35vh);
+  left: 2.75vw;
+
+  background-image: url('../assets/images/control-rods.png'); 
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain; 
+  background-color: transparent; 
+
+  width: 9.5rem; 
+  height: 4.5rem;
+}
+
+.harvest-plutonium
+{
+  background-image: url('../assets/images/ui/harvest-plutonium.png'); 
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain; 
+  background-color: transparent; 
+  
+  border: none;
+  cursor: pointer;
+
+  width: 20rem; 
+  height: 5rem;
+}
+
+.harvest-plutonium:hover
+{
+  transform: scale(1.05);
+}
+
+.harvest-plutonium:active
+{
+  transform: scale(0.95);
+}

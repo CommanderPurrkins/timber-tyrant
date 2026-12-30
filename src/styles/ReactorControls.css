@@ -1,0 +1,410 @@
+.central-control-panel
+{
+    background-image: url('../assets/images/tree-panel-background.png'); 
+
+    background-position: center;
+    background-repeat: repeat;
+    background-size: contain; 
+    background-color: transparent; 
+
+    justify-content: space-between; 
+    align-items: center; 
+    text-align: center;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    
+    flex-direction: column; 
+
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 0.5rem rgba(0, 0, 0, 0.5);
+
+    padding: 2.5rem 2.5rem; 
+    
+    margin: 2rem;
+
+    max-width: 75rem;
+    max-height: 55rem;
+}
+
+.central-control-panel:hover 
+{
+  box-shadow: 0 0.5rem 0.5rem rgba(0, 0, 0, 0.75);
+}
+
+.reactor-controls-panel
+{
+  background-image: url('../assets/images/metal-background.png'); 
+
+  background-position: center;
+  background-repeat: repeat;
+  background-size: contain; 
+  background-color: transparent;
+
+  border-radius: 0.5rem;
+
+  padding: 0.25rem 0.25rem; 
+  border: 0.15rem solid #2a2a35;
+    
+  margin: 0.5rem;
+
+  zoom: 0.45;
+}
+
+.control-panel-tittle
+{
+  background-image: url('../assets/images/steel-background.png'); 
+
+  background-position: center;
+  background-repeat: repeat;
+  background-size: contain; 
+  background-color: transparent; 
+
+  justify-content: space-between; 
+  align-items: center;  
+  text-align: center;
+
+  display: flex;
+
+  border-radius: 0.5rem;
+  border: 0.15rem solid #2a2a35;
+
+  padding: 1rem 1rem; 
+  margin: 0.5rem;
+}
+
+.reactor-controls
+{
+  display: flex;
+}
+
+.gauge-container 
+{
+  background-image: url('../assets/images/steel-background.png'); 
+
+  background-position: center;
+  background-repeat: repeat;
+  background-size: contain; 
+  background-color: transparent; 
+
+  border-radius: 0.5rem;
+
+  padding: 2.5rem 2.5rem; 
+  border: 0.15rem solid #2a2a35;
+    
+  margin: 2rem;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+
+  width: 20rem;
+  height: 20rem;
+
+  container-type: inline-size; 
+  position: relative;
+}
+
+/* --------------------- */
+/*      TEMPERATURE      */
+/* --------------------- */
+
+.temperature-gauge 
+{
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  grid-area: 1 / 1 / 4 / 4;
+
+  --analog-gauge-start-angle: 235deg;
+  --analog-gauge-range: 250deg; 
+  --analog-gauge-segments: 10;
+  --analog-gauge-segments-w: 2deg; 
+
+  --analog-gauge-bg: #009, #69f, #ff0, #f90, #f00 var(--analog-gauge-range), #0000 var(--analog-gauge-range);
+
+  background: conic-gradient(from var(--analog-gauge-start-angle, 235deg), var(--analog-gauge-bg));
+
+  --analog-gauge-mask-circle: radial-gradient(circle at 50% 50%, #0000 60%, #000 60.5%);
+
+  --analog-gauge-mask-segment: repeating-conic-gradient(
+    from var(--analog-gauge-start-angle, 235deg) at 50% 50%,
+    #000 0 calc((var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10)) - var(--analog-gauge-segments-w, 2deg)),
+    #0000 0 calc(var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10))
+  );
+  -webkit-mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  -webkit-mask-composite: source-in;
+  
+  mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  mask-composite: intersect;
+}
+
+/* --------------------- */
+/*       PRESSURE        */
+/* --------------------- */
+
+.pressure-gauge 
+{
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  grid-area: 1 / 1 / 4 / 4;
+
+  --analog-gauge-start-angle: 235deg;
+  --analog-gauge-range: 250deg; 
+  --analog-gauge-segments: 10;
+  --analog-gauge-segments-w: 2deg; 
+
+  --analog-gauge-bg: #80FF00, #B9EF61, #F2DFC1, #FA5E51, #FF0000 var(--analog-gauge-range), #0000 var(--analog-gauge-range);
+
+  background: conic-gradient(from var(--analog-gauge-start-angle, 235deg), var(--analog-gauge-bg));
+
+  --analog-gauge-mask-circle: radial-gradient(circle at 50% 50%, #0000 60%, #000 60.5%);
+
+  --analog-gauge-mask-segment: repeating-conic-gradient(
+    from var(--analog-gauge-start-angle, 235deg) at 50% 50%,
+    #000 0 calc((var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10)) - var(--analog-gauge-segments-w, 2deg)),
+    #0000 0 calc(var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10))
+  );
+  -webkit-mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  -webkit-mask-composite: source-in;
+  
+  mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  mask-composite: intersect;
+}
+
+/* --------------------- */
+/*      ELECTRICITY      */
+/* --------------------- */
+
+.electricity-gauge 
+{
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  grid-area: 1 / 1 / 4 / 4;
+
+  --analog-gauge-start-angle: 235deg;
+  --analog-gauge-range: 250deg; 
+  --analog-gauge-segments: 20;
+  --analog-gauge-segments-w: 2deg; 
+
+  --analog-gauge-bg: #03045e, #023e8a, #0096c7, #00b4d8, #90e0ef var(--analog-gauge-range), #0000 var(--analog-gauge-range);
+
+  background: conic-gradient(from var(--analog-gauge-start-angle, 235deg), var(--analog-gauge-bg));
+
+  --analog-gauge-mask-circle: radial-gradient(circle at 50% 50%, #0000 60%, #000 60.5%);
+
+  --analog-gauge-mask-segment: repeating-conic-gradient(
+    from var(--analog-gauge-start-angle, 235deg) at 50% 50%,
+    #000 0 calc((var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10)) - var(--analog-gauge-segments-w, 2deg)),
+    #0000 0 calc(var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10))
+  );
+  -webkit-mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  -webkit-mask-composite: source-in;
+  
+  mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  mask-composite: intersect;
+}
+
+/* --------------------- */
+/*         PUMP          */
+/* --------------------- */
+
+.pump-gauge 
+{
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  grid-area: 1 / 1 / 4 / 4;
+
+  --analog-gauge-start-angle: 235deg;
+  --analog-gauge-range: 250deg; 
+  --analog-gauge-segments: 10;
+  --analog-gauge-segments-w: 2deg; 
+
+  --analog-gauge-bg: #000000, #7E7464, #F2DFC1, #F97061, #FF0000 var(--analog-gauge-range), #0000 var(--analog-gauge-range);
+
+  background: conic-gradient(from var(--analog-gauge-start-angle, 235deg), var(--analog-gauge-bg));
+
+  --analog-gauge-mask-circle: radial-gradient(circle at 50% 50%, #0000 60%, #000 60.5%);
+
+  --analog-gauge-mask-segment: repeating-conic-gradient(
+    from var(--analog-gauge-start-angle, 235deg) at 50% 50%,
+    #000 0 calc((var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10)) - var(--analog-gauge-segments-w, 2deg)),
+    #0000 0 calc(var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10))
+  );
+  -webkit-mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  -webkit-mask-composite: source-in;
+  
+  mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  mask-composite: intersect;
+}
+
+/* --------------------- */
+/*      RADIATION        */
+/* --------------------- */
+
+.radiation-gauge 
+{
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  grid-area: 1 / 1 / 4 / 4;
+
+  --analog-gauge-start-angle: 235deg;
+  --analog-gauge-range: 250deg; 
+  --analog-gauge-segments: 5;
+  --analog-gauge-segments-w: 2deg; 
+
+  --analog-gauge-bg: #240046, #9d4edd, #ff9e00, #ff8500, #ff6d00 var(--analog-gauge-range), #0000 var(--analog-gauge-range);
+
+  background: conic-gradient(from var(--analog-gauge-start-angle, 235deg), var(--analog-gauge-bg));
+
+  --analog-gauge-mask-circle: radial-gradient(circle at 50% 50%, #0000 60%, #000 60.5%);
+
+  --analog-gauge-mask-segment: repeating-conic-gradient(
+    from var(--analog-gauge-start-angle, 235deg) at 50% 50%,
+    #000 0 calc((var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10)) - var(--analog-gauge-segments-w, 2deg)),
+    #0000 0 calc(var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10))
+  );
+  -webkit-mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  -webkit-mask-composite: source-in;
+  
+  mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  mask-composite: intersect;
+}
+
+/* --------------------- */
+/*          BREED        */
+/* --------------------- */
+
+.breed-gauge 
+{
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  grid-area: 1 / 1 / 4 / 4;
+
+  --analog-gauge-start-angle: 235deg;
+  --analog-gauge-range: 250deg; 
+  --analog-gauge-segments: 10;
+  --analog-gauge-segments-w: 2deg; 
+
+  --analog-gauge-bg: #004b23, #007200, #38b000, #9ef01a, #ccff33 var(--analog-gauge-range), #0000 var(--analog-gauge-range);
+
+  background: conic-gradient(from var(--analog-gauge-start-angle, 235deg), var(--analog-gauge-bg));
+
+  --analog-gauge-mask-circle: radial-gradient(circle at 50% 50%, #0000 60%, #000 60.5%);
+
+  --analog-gauge-mask-segment: repeating-conic-gradient(
+    from var(--analog-gauge-start-angle, 235deg) at 50% 50%,
+    #000 0 calc((var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10)) - var(--analog-gauge-segments-w, 2deg)),
+    #0000 0 calc(var(--analog-gauge-range, 250deg) / var(--analog-gauge-segments, 10))
+  );
+  -webkit-mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  -webkit-mask-composite: source-in;
+  
+  mask: var(--analog-gauge-mask-circle), var(--analog-gauge-mask-segment);
+  mask-composite: intersect;
+}
+
+.temperature-needle 
+{
+  align-self: center;
+  grid-area: 2 / 1 / 3 / 3;
+  
+  --analog-gauge-needle-h: 1.5rem; 
+  height: var(--analog-gauge-needle-h);
+
+  background: #2a2a35; 
+
+  --_m: calc(100cqi / 6);
+  
+  -webkit-mask: radial-gradient(circle at calc(100% - var(--_m)) 50%, #0000 0 2.5cqi, #FFF 2.5cqi);
+  mask: radial-gradient(circle at calc(100% - var(--_m)) 50%, #0000 0 2.5cqi, #FFF 2.5cqi);
+
+  transform-origin: calc(100% - var(--_m)) 50%;
+  clip-path: polygon(7.5% 50%, 78% 0%, 83% 35%, 83% 65%, 78% 100%);
+
+  z-index: 2;
+
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: transform;
+}
+
+.min-value { grid-area: 3 / 1 / 4 / 2; margin-top: 50%; }
+.max-value { grid-area: 3 / 3 / 4 / 4; margin-top: 50%; }
+.temperature-value { grid-area: 3 / 2 / 4 / 3; margin-top: 10%; font-size: larger; }
+
+.reactor-rod-control
+{
+  background-image: url('../assets/images/steel-background.png'); 
+
+  background-position: center;
+  background-repeat: repeat;
+  background-size: contain; 
+  background-color: transparent; 
+
+  justify-content: space-between; 
+  align-items: center; 
+  text-align: center;
+
+  display: flex;
+
+  border-radius: 0.5rem;
+
+  padding: 2.5rem 2.5rem; 
+  border: 0.15rem solid #2a2a35;
+    
+  margin: 2rem;
+}
+
+.rod-slider
+{
+  writing-mode: vertical-lr;
+  appearance: none; 
+  -webkit-appearance: none;
+  width: 0.5rem;               
+  height: 10rem;
+  background: #2a2a35; 
+  border: 2px solid #414141;
+  border-radius: 1rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.rod-slider::-webkit-slider-thumb 
+{
+  -webkit-appearance: none;
+  appearance: none;
+  width: 44px;
+  height: 18px;
+  border: 0;
+  background: url('../assets/images/ui/black-knob.png');
+  cursor: pointer;
+}
+
+.reactor-slider-value
+{
+  background-image: url('../assets/images/steel-background.png'); 
+
+  background-position: center;
+  background-repeat: repeat;
+  background-size: contain; 
+  background-color: transparent; 
+
+  justify-content: space-between; 
+  align-items: center; 
+  text-align: center;
+
+  display: flex;
+
+  border-radius: 0.5rem;
+
+  padding: 0.5rem 0.5rem; 
+  border: 0.15rem solid #2a2a35;
+  margin: 2rem;
+}

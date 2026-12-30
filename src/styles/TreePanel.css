@@ -1,0 +1,181 @@
+.tree-panel
+{
+  background-image: url('../assets/images/tree-panel-background.png'); 
+
+  background-position: center;
+  background-repeat: repeat;
+  background-size: contain; 
+  background-color: transparent; 
+
+  display: flex;
+  align-items: center;
+  line-height: 1.5;
+
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 0.5rem rgba(0, 0, 0, 0.5);
+
+  gap: 0.5rem;
+  padding: 2.5rem 2rem; 
+  margin: 2rem;
+
+  max-width: 35rem;
+}
+
+.tree-zone
+{
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+
+  justify-content: space-between; 
+  align-items: center; 
+  text-align: center;
+}
+
+.mult-zone
+{
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+
+  gap: 0.5rem;
+}
+
+.mult-bar
+{
+  background-color: #eee;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25) inset;
+  border: 0.2rem solid rgba(0, 0, 0, 0.75);
+
+  width: 1rem;   
+  height: 20rem;  
+  
+  writing-mode: vertical-lr;
+  direction: rtl;
+}
+
+.mult-bar[value]::-webkit-progress-value 
+{
+  background-image:
+	linear-gradient(45deg, transparent 33%, rgba(0, 0, 0, .1) 33%, rgba(0,0, 0, .1) 66%, transparent 66%),
+  linear-gradient(to right, rgba(255, 255, 255, .25), rgba(0, 0, 0, .25)),
+  linear-gradient(to top, rgb(255, 0, 0), rgb(0, 255, 0));
+
+  background-size: 20px 35px, 100% 100%, 100% 100%;
+}
+
+.tree-panel:hover 
+{
+  box-shadow: 0 0.5rem 0.5rem rgba(0, 0, 0, 0.75);
+}
+
+.tree-button
+{
+  cursor: var(--cursor-sprite) 0 0, pointer !important;
+
+  background-image: url('../assets/images/tree.svg'); 
+
+  background-position: center;
+  background-repeat: no-repeat;
+
+  background-size: contain; 
+  background-color: transparent; 
+  
+  border: none;
+  cursor: pointer;
+
+  width: 20rem; 
+  height: 20rem;
+}
+
+.golden-tree 
+{
+  filter: sepia(100%) hue-rotate(5deg) saturate(300%) brightness(1.2) drop-shadow(0 0 8px #ffca3a);
+}
+
+.normal-tree 
+{
+  filter: none
+}
+
+.tree-button:hover
+{
+  transform: scale(1.05);
+}
+
+.life-bar
+{
+  background-color: #eee;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25) inset;
+  border: 0.2rem solid rgba(0, 0, 0, 0.75);
+
+  width: 12rem;   
+  height: 1rem; 
+
+  margin-bottom: 1rem;
+  border-radius: 1rem;
+  overflow: hidden;
+
+  writing-mode: horizontal-tb;
+  direction: rtl;
+}
+
+.life-bar[value]::-webkit-progress-value 
+{
+  background-image:
+	linear-gradient(45deg, transparent 33%, rgba(0, 0, 0, .1) 33%, rgba(0,0, 0, .1) 66%, transparent 66%),
+  linear-gradient(to right, rgba(255, 255, 255, .25), rgba(0, 0, 0, .25)),
+  linear-gradient(to top, rgb(255, 0, 0), rgb(250, 0, 0));
+
+  border-radius: 1rem;
+
+  background-size: 35px 20px, 100% 100%, 100% 100%;
+}
+
+.life-zone
+{
+  display: flex;
+  align-items: center;
+}
+
+.heart-img
+{
+  width: 2rem; 
+  height: 2rem;
+
+  margin-left: 0.75rem;
+}
+
+.tree-button:active 
+{
+  transform: scale(0.95);
+}
+
+.garden-button
+{
+  background-image: url('../assets/images/ui/garden-button.png'); 
+
+  background-position: center;
+  background-repeat: no-repeat;
+
+  background-size: contain; 
+  background-color: transparent; 
+  
+  border: none;
+  cursor: pointer;
+
+  width: 15rem; 
+  height: 10rem;
+}
+
+.garden-button:hover 
+{
+  animation-name: bounce;
+  animation-duration: 0.4s;
+  animation-timing-function: ease-in-out;
+  animation-delay: 0s;
+  animation-direction: alternate;
+  animation-iteration-count: 3s;
+  animation-fill-mode: forwards;
+  animation-play-state: running;
+}

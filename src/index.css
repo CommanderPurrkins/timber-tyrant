@@ -1,0 +1,76 @@
+* 
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root 
+{
+  --cursor-sprite: url('/icons/axe.png');
+
+  --producer-0-sprite: url('/ui/axes-button.png');
+  --producer-1-sprite: url('/ui/lumberjack-button.png');
+  --producer-2-sprite: url('/ui/beavers-button.png');
+  --producer-3-sprite: url('/ui/wood-chipper-button.png');
+  --producer-4-sprite: url('/ui/wood-processors-button.png');
+  --producer-5-sprite: url('/ui/excavators-button.png');
+  --producer-6-sprite: url('/ui/tree-starters-button.png');
+  --producer-7-sprite: url('/ui/super-lasers-button.png');
+  --producer-8-sprite: url('/ui/fractal-machines-button.png');
+  --producer-9-sprite: url('/ui/time-machines-button.png');
+  --producer-10-sprite: url('/ui/sad-poems-button.png');
+  --producer-11-sprite: url('/ui/tree-worms-button.png');
+  --producer-12-sprite: url('/ui/fake-lumberjack-button.png');
+  --producer-13-sprite: url('/ui/crazybirds-button.png');
+  --producer-14-sprite: url('/ui/ovnis-button.png');
+  --producer-15-sprite: url('/ui/quarks-button.PNG');
+  --producer-16-sprite: url('/ui/supernova-button.PNG');
+  --producer-17-sprite: url('/ui/blackhole-button.PNG');
+  --producer-18-sprite: url('/ui/shell-button.PNG');
+  --producer-19-sprite: url('/ui/framework-button.PNG');
+  --producer-20-sprite: url('/ui/ai-button.PNG');
+  --producer-21-sprite: url('/ui/ram-button.PNG');
+  --producer-22-sprite: url('/ui/cpu-button.PNG');
+  --producer-23-sprite: url('/ui/gpu-button.PNG');
+  --producer-24-sprite: url('/ui/npu-button.PNG');
+}
+
+body 
+{
+  font-family: 'Press Start 2P', system-ui;
+  background-color: #C9DAF3;
+}
+
+img
+{
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+@keyframes stretch 
+{
+    0%, 100% 
+    {
+      transform: scaleX(1);
+    }
+    50% 
+    {
+      transform: scaleX(1.25);
+    }
+}
+
+@keyframes bounce 
+{
+    0%,
+    100% {
+      transform: scale(1);
+    }
+    25%,
+    75% {
+      transform: scale(0.9);
+    }
+    50% {
+      transform: scale(1.1);
+    }
+}

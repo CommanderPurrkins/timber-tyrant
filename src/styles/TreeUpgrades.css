@@ -1,0 +1,195 @@
+.upgrades-panel
+{
+    background-image: url('../assets/images/upgrade-background.png');
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 0.5rem rgba(0, 0, 0, 0.75);
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    padding: 0.75rem;
+    
+    max-height: 10rem;
+    max-width: 35rem;
+
+    margin-bottom: 2.5rem;
+}
+
+.upgrade
+{
+    background-color: #FFFFFF;
+    border-radius: 0.75rem;
+    border: 0.15rem solid rgba(0, 0, 0, 0.75);
+    box-shadow: 0 0.5rem 0.5rem rgba(0, 0, 0, 0.75);
+
+    margin-top: 1rem;
+    padding: 0.5rem;
+    gap: 0.5rem;
+
+    display: flex;
+    align-items: center;
+}
+
+.upgrade:hover
+{
+  transform: scale(0.95);
+}
+
+.upgrade-button
+{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain; 
+    background-color: transparent; 
+  
+    border: none;
+    cursor: pointer;
+
+    width: 5rem; 
+    height: 5rem;
+}
+
+.upgrade-button:active
+{
+  transform: scale(0.95);
+}
+
+.upgrade-button-0 { background-image: url('../assets/images/ui/tree-update-1.png');}
+.upgrade-button-1 { background-image: url('../assets/images/ui/tree-update-2.png');}
+.upgrade-button-2 { background-image: url('../assets/images/ui/saws-upgrade.png');}
+.upgrade-button-3 { background-image: url('../assets/images/ui/chainsaw-upgrade.png');}
+.upgrade-button-4 { background-image: url('../assets/images/ui/guitar-upgrade.png');}
+.upgrade-button-5 { background-image: url('../assets/images/ui/brainwash-upgrade.png');}
+.upgrade-button-6 { background-image: url('../assets/images/ui/tooth-upgrade.png');}
+.upgrade-button-7 { background-image: url('../assets/images/ui/gears-upgrade.png');}
+.upgrade-button-8 { background-image: url('../assets/images/ui/pistons-upgrade.png');}
+.upgrade-button-9 { background-image: url('../assets/images/ui/motors-upgrade.png');}
+.upgrade-button-10 { background-image: url('../assets/images/ui/fractal-light-upgrade.png');}
+.upgrade-button-11 { background-image: url('../assets/images/ui/math-upgrade.png');}
+.upgrade-button-12 { background-image: url('../assets/images/ui/fractal-core-upgrade.png');}
+.upgrade-button-13 { background-image: url('../assets/images/ui/clock-upgrade.png');}
+.upgrade-button-14 { background-image: url('../assets/images/ui/delorean-upgrade.png');}
+.upgrade-button-15 { background-image: url('../assets/images/ui/digital-clock-upgrade.png');}
+.upgrade-button-16 { background-image: url('../assets/images/ui/ink-upgrade.png');}
+.upgrade-button-17 { background-image: url('../assets/images/ui/write-machine-upgrade.png');}
+.upgrade-button-18 { background-image: url('../assets/images/ui/printers-upgrade.png');}
+.upgrade-button-19 { background-image: url('../assets/images/ui/dna-upgrade.png');}
+.upgrade-button-20 { background-image: url('../assets/images/ui/crazyworms-upgrade.png');}
+.upgrade-button-21 { background-image: url('../assets/images/ui/pace-upgrade.png');}
+
+.producers-panel
+{
+    background-image: url('../assets/images/upgrade-background.png');
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 0.5rem rgba(0, 0, 0, 0.75);
+
+    overflow-y: auto;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+
+    max-height: 20rem;
+}
+
+.producer
+{
+    background-color: #FFFFFF;
+    border-radius: 0.75rem;
+    border: 0.15rem solid rgba(0, 0, 0, 0.75);
+    box-shadow: 0 0.5rem 0.5rem rgba(0, 0, 0, 0.75);
+
+    margin-top: 1rem;
+    padding: 1rem;
+    gap: 1rem;
+
+    display: flex;
+    align-items: center;
+}
+
+.producer:hover
+{
+  transform: scale(0.95);
+}
+
+.producer-button
+{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain; 
+    background-color: transparent; 
+  
+    border: none;
+    cursor: pointer;
+
+    width: 20rem; 
+    height: 5rem;
+}
+
+.producer-button:active
+{
+  transform: scale(0.95);
+}
+
+.producer-button-0 { background-image: var(--producer-0-sprite);}
+.producer-button-1 { background-image: var(--producer-1-sprite);}
+.producer-button-2 { background-image: var(--producer-2-sprite);}
+.producer-button-3 { background-image: var(--producer-3-sprite);}
+.producer-button-4 { background-image: var(--producer-4-sprite);}
+.producer-button-5 { background-image: var(--producer-5-sprite);}
+.producer-button-6 { background-image: var(--producer-6-sprite);}
+.producer-button-7 { background-image: var(--producer-7-sprite);}
+.producer-button-8 { background-image: var(--producer-8-sprite);}
+.producer-button-9 { background-image: var(--producer-9-sprite);}
+.producer-button-10 { background-image: var(--producer-10-sprite);}
+.producer-button-11 { background-image: var(--producer-11-sprite);}
+.producer-button-12 { background-image: var(--producer-12-sprite);}
+.producer-button-13 { background-image: var(--producer-13-sprite);}
+.producer-button-14 { background-image: var(--producer-14-sprite);}
+.producer-button-15 { background-image: var(--producer-15-sprite);}
+.producer-button-16 { background-image: var(--producer-16-sprite);}
+.producer-button-17 { background-image: var(--producer-17-sprite);}
+.producer-button-18 { background-image: var(--producer-18-sprite);}
+.producer-button-19 { background-image: var(--producer-19-sprite);}
+.producer-button-20 { background-image: var(--producer-20-sprite);}
+.producer-button-21 { background-image: var(--producer-21-sprite);}
+.producer-button-22 { background-image: var(--producer-22-sprite);}
+.producer-button-23 { background-image: var(--producer-23-sprite);}
+.producer-button-24 { background-image: var(--producer-24-sprite);}
+
+
+.producer-section
+{
+    text-align: justify;
+}
+
+.can-buy { color: #8ac926; }
+.cannot-buy { color: #ff595e; }
+
+.producer-amount
+{
+    background-image: url('../assets/images/ui/amount-panel.png');
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain; 
+    background-color: transparent; 
+
+    align-items: center; 
+    text-align: center;
+    display: flex;
+  
+    border: none;
+    cursor: pointer;
+
+    width: 7.5rem; 
+    height: 5rem;
+    margin-left: 1rem;
+}
+
+.producer-amount h3
+{
+    margin-left: 1rem;
+}
